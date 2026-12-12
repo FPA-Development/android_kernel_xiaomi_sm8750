@@ -20,3 +20,13 @@ config XM_POWER_SUPPLY
 
 	  All parts are built as separate modules, named as on the stock
 	  firmware.
+
+config MCA_EXTERNAL_WIRELESS_SC96281
+	tristate "SouthChip SC96281 wireless charger IC driver"
+	depends on XM_POWER_SUPPLY && I2C
+	help
+	  Support for the SouthChip SC96281 wireless power receiver IC used
+	  with Xiaomi's MCA charging stack (e.g., POCO F7 Ultra / Redmi K80 Pro).
+
+	  To compile this driver as a module, choose M here: the module
+	  will be called sc96281_comp.
